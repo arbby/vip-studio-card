@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100f0d">
+<title>The VIP Studio | Digital Business Card</title>
+<meta name="description" content="Connect with The VIP Studio. Book a photography session, find our studio and follow our work.">
+<style>
+:root{--bg:#100f0d;--panel:#191713;--gold:#c9a86a;--gold2:#ead6a5;--muted:#bdb4a3;--line:#51432d}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#292116 0,#100f0d 48%);color:#f7f1e5;font-family:Georgia,'Times New Roman',serif}
+.wrap{width:min(100% - 30px,520px);margin:0 auto;padding:28px 0 36px}
+.brand{display:flex;justify-content:space-between;align-items:center;gap:10px;letter-spacing:.15em;color:var(--gold2);font-size:13px}
+.brand small{font:10px Arial,sans-serif;letter-spacing:.12em;color:var(--muted);text-align:right}
+.hero{margin:24px 0 22px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:linear-gradient(145deg,#30271b,#15130f)}
+.hero-art{min-height:210px;display:grid;place-items:center;text-align:center;padding:28px;background:linear-gradient(135deg,rgba(10,10,10,.2),rgba(10,10,10,.78)),linear-gradient(120deg,#8a7047,#211b13 55%,#090909)}
+.monogram{font-size:58px;color:#e8d5aa;letter-spacing:.08em;text-shadow:0 4px 25px #000}
+.hero-copy{padding:23px 22px 25px;text-align:center}
+h1{font-weight:400;font-size:clamp(27px,7vw,36px);line-height:1.13;margin:0 0 12px;color:var(--gold2)}
+.sub{font:13px/1.6 Arial,sans-serif;color:var(--muted);margin:0}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin:16px 0}
+a.btn,button.btn{min-height:54px;padding:15px 12px;border-radius:11px;text-decoration:none;text-align:center;display:flex;justify-content:center;align-items:center;gap:8px;font:600 13px Arial,sans-serif;letter-spacing:.02em;border:1px solid var(--line);color:var(--gold2);background:#1b1915}
+a.primary{grid-column:1/-1;background:linear-gradient(120deg,#e2c78d,#b18b4e);color:#17120b;border:0;font-weight:700}
+a.btn:focus-visible,button:focus-visible{outline:3px solid white;outline-offset:3px}
+.section{margin-top:26px}.section h2{font:11px Arial,sans-serif;letter-spacing:.22em;color:var(--gold);text-transform:uppercase;margin:0 0 12px}
+.info{border:1px solid var(--line);border-radius:13px;background:rgba(25,23,19,.8);padding:16px;color:var(--muted);font:13px/1.75 Arial,sans-serif}
+.footer{text-align:center;color:#8f8574;font:10px Arial,sans-serif;letter-spacing:.18em;margin-top:30px}
+#status{font:12px Arial,sans-serif;color:var(--gold2);text-align:center;min-height:18px;margin-top:8px}
+@media(min-width:460px){.hero-art{min-height:250px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="brand"><strong>THE VIP STUDIO</strong><small>PHOTOGRAPHY • EXPERIENCES</small></header>
+  <section class="hero">
+    <div class="hero-art" role="img" aria-label="The VIP Studio gold monogram">
+      <div><div class="monogram">VIP</div><div style="font:10px Arial,sans-serif;letter-spacing:.35em;color:#e8d5aa">THE VIP STUDIO</div></div>
+    </div>
+    <div class="hero-copy">
+      <h1>Every Moment Deserves to Be Remembered.</h1>
+      <p class="sub">A photography experience made special.</p>
+    </div>
+  </section>
+  <div class="actions">
+    <a class="btn primary" id="booking" target="_blank" rel="noopener">BOOK YOUR SESSION ↗</a>
+    <a class="btn" id="facebook" target="_blank" rel="noopener">Facebook ↗</a>
+    <a class="btn" id="instagram" target="_blank" rel="noopener">Instagram ↗</a>
+    <a class="btn" id="maps" target="_blank" rel="noopener">Find Our Studio ↗</a>
+    <a class="btn" id="call">Call the Studio ↗</a>
+    <a class="btn" id="email">Email Us ↗</a>
+    <a class="btn" href="#" id="save">Save Contact ↓</a>
+    <a class="btn" href="#" id="share">Share Card ↗</a>
+  </div>
+  <div id="status" aria-live="polite"></div>
+  <section class="section">
+    <h2>About the Studio</h2>
+    <div class="info">The VIP Studio creates memorable photography experiences for life's milestones, celebrations and special moments. Get in touch to explore our services and reserve your session.</div>
+  </section>
+  <section class="section">
+    <h2>Get in Touch</h2>
+    <div class="info">
+      <div><strong style="color:#ead6a5">Phone:</strong> <a style="color:#ead6a5" href="tel:09053478728">0905 347 8728</a></div>
+      <div><strong style="color:#ead6a5">Email:</strong> <a style="color:#ead6a5" href="mailto:thevipstudio23@gmail.com">thevipstudio23@gmail.com</a></div>
+      <div style="margin-top:8px">Follow our Facebook and Instagram pages or use the booking link above to make an inquiry.</div>
+    </div>
+  </section>
+  <footer class="footer">TAP • CONNECT • BOOK<br><br>© <span id="year"></span> THE VIP STUDIO</footer>
+</main>
+<script>
+const BUSINESS = {
+ name:"The VIP Studio",
+ phone:"09053478728",
+ email:"thevipstudio23@gmail.com",
+ facebook:"https://www.facebook.com/share/1A4kG9D1by/?mibextid=wwXIfr",
+ instagram:"https://www.instagram.com/thevipstudio23?cnvx=c3hrbzltMmNibDd1&utm_source=qr",
+ booking:"https://thevipstudio23.netlify.app/?fbclid=IwVERFWAV-X29leHRuA2FlbQIxMABwZG9mAWZkaWQWUTZ80XmElflHCnO43aT--Dzcys0jQHNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR86y9O4UkVfbr6WmbUPrTVJC3TljpuBUSdHP1tKLNgNSYAT0hZBaxAdVXyhUw_aem_0FEpAz8VoSRDR43NM2mg2w",
+ maps:"https://maps.app.goo.gl/jyueEGVARqcD2Rq78?g_st=ic"
+};
+document.getElementById("booking").href=BUSINESS.booking;
+document.getElementById("facebook").href=BUSINESS.facebook;
+document.getElementById("instagram").href=BUSINESS.instagram;
+document.getElementById("maps").href=BUSINESS.maps;
+document.getElementById("call").href="tel:"+BUSINESS.phone;
+document.getElementById("email").href="mailto:"+BUSINESS.email;
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("save").addEventListener("click",e=>{
+ e.preventDefault();
+ const vcard=["BEGIN:VCARD","VERSION:3.0","FN:"+BUSINESS.name,"ORG:"+BUSINESS.name,
+ "TEL;TYPE=WORK,VOICE:"+BUSINESS.phone,"EMAIL:"+BUSINESS.email,
+ "URL:"+BUSINESS.booking,"END:VCARD"].join("\r\n");
+ const blob=new Blob([vcard],{type:"text/vcard;charset=utf-8"}),url=URL.createObjectURL(blob);
+ const a=document.createElement("a");a.href=url;a.download="The-VIP-Studio.vcf";a.click();URL.revokeObjectURL(url);
+ document.getElementById("status").textContent="Contact file downloaded. Open it to save The VIP Studio to your contacts.";
+});
+document.getElementById("share").addEventListener("click",async e=>{
+ e.preventDefault();
+ try{if(navigator.share){await navigator.share({title:"The VIP Studio",text:"Connect with The VIP Studio",url:location.href});}
+ else{await navigator.clipboard.writeText(location.href);document.getElementById("status").textContent="Business card link copied.";}}
+ catch(err){document.getElementById("status").textContent="Copy the website address from your browser to share it.";}
+});
+</script>
+</body>
+</html>
